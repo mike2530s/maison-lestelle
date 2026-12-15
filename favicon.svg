@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ícono de Maison l'Estelle: la casa de la pantalla de carga, simplificada para tamaños pequeños -->
+  <rect width="64" height="64" rx="14" fill="#2A1216"/>
+  <rect x="9" y="15" width="31" height="13" fill="#671927"/>
+  <rect x="29" y="31" width="13" height="14" fill="#D16C5A" fill-opacity=".75"/>
+  <rect x="12.5" y="18.5" width="3.5" height="6.5" fill="#EBABA1" fill-opacity=".7"/>
+  <rect x="8" y="49" width="22" height="3.5" rx=".8" fill="#C04341" fill-opacity=".8"/>
+  <g fill="none" stroke="#EBABA1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 15H40V28H9Z"/>
+    <path d="M7 15H42"/>
+    <path d="M21 18.5V25M25 18.5V25M29 18.5V25"/>
+    <path d="M7 28.5H57"/>
+    <path d="M16 29V45M53 29V45"/>
+    <path d="M29 31V45M35.5 31V45M42 31V45M29 31H42"/>
+    <path d="M5 45.5H59"/>
+  </g>
+</svg>
