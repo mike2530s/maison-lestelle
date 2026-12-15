@@ -51,7 +51,7 @@ Vercel publica cada cambio que se sube a la rama `main`. `vercel.json` define un
 ## Licencia
 
 - **Código** (HTML, CSS y JavaScript): [MIT](LICENSE) © 2026 Miguel Angel Díaz Rivera.
-- **Imágenes, planos, renders y el proyecto arquitectónico Maison l'Estelle:** © sus autores, todos los derechos reservados. Se publican con autorización como trabajo académico, solo para consulta. **No están cubiertos por la licencia MIT** y no pueden reutilizarse sin permiso de sus autores.
+- **Imágenes, planos, renders y el proyecto arquitectónico Maison l'Estelle:** © sus autores, todos los derechos reservados. Se publican con autorización como trabajo académico, solo para consulta. **No están cubiertos por la licencia MIT** y no pueden reutilizarse sin permiso de sus autores ([detalle](LICENSE-IMAGES.md)).
 
 ---
 
